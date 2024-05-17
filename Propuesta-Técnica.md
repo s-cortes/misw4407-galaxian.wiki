@@ -12,10 +12,10 @@ A continuación, se presenta la propuesta técnica para el desarrollo:
 |                 | Movimientos del Player                  | @s-cortes               | Completado |
 |                 | Disparos del Player                     | @s-cortes               | Completado |
 |                 | Creación balas del Player               | @s-cortes               | Completado |
-| S6              | Creación Invaders                       | @danierazome            | Invasores aparecen antes de que se borre el intro |
+| S6              | Creación Invaders                       | @danierazome            | Completado |
 |                 | Movimiento Invaders (variable global)   | @danierazome            | Completado |
 |                 | Disparos de Invaders                    | @danierazome            | Completado |
-|                 | Creación balas de Invaders              | @danierazome            | Las balas no se deben mover en el eje x |
+|                 | Creación balas de Invaders              | @danierazome            | Completado |
 |                 | Colisión balas player con invasores     | @SSierra1701            | Falta sonido, explosión y recargar numero de balas |
 |                 | Mostrar el puntaje de player            | @SSierra1701            | Pendiente |
 |                 | Colisión balas invasores con player     | @SSierra1701            | Falta Sonido y explosión |
