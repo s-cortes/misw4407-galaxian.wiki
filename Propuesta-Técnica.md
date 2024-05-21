@@ -16,12 +16,12 @@ A continuación, se presenta la propuesta técnica para el desarrollo:
 |                 | Movimiento Invaders (variable global)   | @danierazome            | Completado |
 |                 | Disparos de Invaders                    | @danierazome            | Completado |
 |                 | Creación balas de Invaders              | @danierazome            | Completado |
-|                 | Colisión balas player con invasores     | @SSierra1701            | Falta sonido, explosión y recargar numero de balas |
-|                 | Mostrar el puntaje de player            | @SSierra1701            | Pendiente |
-|                 | Colisión balas invasores con player     | @SSierra1701            | Falta Sonido y explosión |
-|                 | Manejo de vidas del player              | @SSierra1701            | Pendiente |
+|                 | Colisión balas player con invasores     | @SSierra1701            | Completado |
+|                 | Mostrar el puntaje de player            | @SSierra1701            | Completado |
+|                 | Colisión balas invasores con player     | @SSierra1701            | Completado |
+|                 | Manejo de vidas del player              | @SSierra1701            | Completado |
 | S7              | Pausar juego (player, invasores, balas) | @s-cortes               | Completado |
-|                 | Manejo de niveles (pierde el juego)     | @MateoBohorquezUniandes | Falta validar y reiniciar vidas |
+|                 | Manejo de niveles (pierde el juego)     | @MateoBohorquezUniandes | Completado |
 |                 | Manejo de niveles (gana el juego)       | @s-cortes               | Completado |
-|                 | Mostrar Nivel del player                | @danierazome            |  |
-|                 | Contenido para Game over                | @SSierra1701            |  |
+|                 | Mostrar Nivel del player                | @danierazome            | Completado |
+|                 | Contenido para Game over                | @SSierra1701            | Completado |
